@@ -1,6 +1,8 @@
 ---
 title: "Deep learning model for VNS response prediction published in Nature Communications"
 date: 2026-02-01
+journal: "Nature Communications"
+journal_color: "#E8001D"
 category: "Publication"
 summary: "Our multicenter CONNECTiVOS collaboration publishes a deep representation learning model to predict response to vagus nerve stimulation, now available in Nature Communications."
 ---

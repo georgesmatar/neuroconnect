@@ -1,6 +1,8 @@
 ---
 title: "NeuroConnect Lab launches new website and SEEG research program"
 date: 2025-05-01
+journal: "Lab News"
+journal_color: "#0077cc"
 category: "Lab News"
 summary: "We are excited to launch the NeuroConnect Lab website and announce a new prospective study on high-frequency oscillations as surgical biomarkers in drug-resistant focal epilepsy."
 ---

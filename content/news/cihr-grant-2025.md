@@ -1,6 +1,8 @@
 ---
 title: "Lab receives CIHR grant for pediatric epilepsy surgery outcomes study"
 date: 2025-03-15
+journal: "CIHR Award"
+journal_color: "#1a6b3c"
 category: "Award"
 summary: "We are proud to announce a 3-year CIHR operating grant to study long-term cognitive and seizure outcomes following epilepsy surgery in pediatric and adult populations."
 ---

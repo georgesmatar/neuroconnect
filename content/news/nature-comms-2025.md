@@ -1,6 +1,8 @@
 ---
 title: "New paper in Nature Communications: personalized biomarkers in temporal lobe epilepsy"
 date: 2025-04-10
+journal: "Nature Communications"
+journal_color: "#E8001D"
 category: "Publication"
 summary: "Our collaborative work published in Nature Communications identifies reproducible multiscale functional network signatures in temporal lobe epilepsy with personalized biomarker potential."
 ---
